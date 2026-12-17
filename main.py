@@ -15,6 +15,7 @@ ENTRY = (
 
 assert len(ENTRY) <= 140, len(ENTRY)
 assert len(ENTRY.split()) <= 25, len(ENTRY.split())
+assert ENTRY == ENTRY.strip() and "\n" not in ENTRY
 
 
 def main() -> None:
@@ -27,3 +28,4 @@ if __name__ == "__main__":
     main()
 # The returning swan makes the excuse memorable.
 # Pastries soften the two-hour delay.
+# Revised: single-line guard added, entry text unchanged.
